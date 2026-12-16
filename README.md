@@ -1,50 +1,50 @@
-# Weather Dashboard
+# Панель погоды
 
-A simple website where you choose a city and see its weather.
+Простой веб‑сайт, на котором вы выбираете город и видите погоду в нём.
 
-## Features
+## Возможности
 
-- Search any city in the world, with suggestions as you type
-- Current weather: temperature, feels like, humidity, wind, pressure, UV
-- Sunrise and sunset times
-- Hourly forecast (next 12 hours)
-- 5-day forecast
-- Local time and date of the selected city
-- Light / Dark mode
-- Celsius / Fahrenheit switch
-- "Current Location" button
-- Remembers your last city, theme and unit
+* Поиск любого города в мире с подсказками по мере ввода.
+* Текущая погода: температура, ощущается как, влажность, ветер, давление, УФ‑индекс.
+* Время восхода и захода солнца.
+* Почасовой прогноз (на ближайшие 12 часов).
+* Прогноз на 5 дней.
+* Местное время и дата выбранного города.
+* Светлый / тёмный режим.
+* Переключение между градусами Цельсия и Фаренгейта.
+* Кнопка «Текущее местоположение».
+* Запоминает последний выбранный город, тему оформления и единицы измерения.
 
-## Files
+## Файлы
 
-| File         | What it does                          |
-| ------------ | ------------------------------------- |
-| `index.html` | Page structure                        |
-| `style.css`  | Design and layout (light and dark)    |
-| `script.js`  | Loads weather data and updates the page |
+| Файл | Что делает |
+|------|-----------|
+| `index.html` | Структура страницы |
+| `style.css` | Дизайн и вёрстка (светлый и тёмный режимы) |
+| `script.js` | Загружает данные о погоде и обновляет страницу |
 
-## How to run
+## Как запустить
 
-1. Put `index.html`, `style.css` and `script.js` in the same folder.
-2. Open `index.html` in your browser.
-3. Make sure you are connected to the internet.
+1. Поместите файлы `index.html`, `style.css` и `script.js` в одну папку.
+2. Откройте файл `index.html` в браузере.
+3. Убедитесь, что у вас есть подключение к интернету.
 
-No installation or API key is needed.
+Установка и API‑ключ не требуются.
 
 ## API
 
-The project uses [Open-Meteo](https://open-meteo.com/), a free weather API:
+Проект использует [Open‑Meteo](https://open-meteo.com/) — бесплатный погодный API:
 
-- Forecast: `https://api.open-meteo.com/v1/forecast`
-- City search: `https://geocoding-api.open-meteo.com/v1/search`
+* Прогноз: `https://api.open-meteo.com/v1/forecast`
+* Поиск городов: `https://geocoding-api.open-meteo.com/v1/search`
 
-Open-Meteo is free for non-commercial use.
+Open‑Meteo бесплатен для некоммерческого использования.
 
-## Hosting online
+## Размещение в интернете
 
-Upload the three files to any static host, for example GitHub Pages, Netlify or Vercel.
+Загрузите три файла на любой хостинг статических сайтов — например, GitHub Pages, Netlify или Vercel.
 
-## Notes
+## Примечания
 
-- The weather icons are emoji.
-- The design is based on a Figma weather dashboard layout.
+* Иконки погоды представлены в виде эмодзи.
+* Дизайн основан на макете панели погоды в Figma.
