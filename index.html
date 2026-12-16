@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top">
+    <button class="pill toggle" id="mode">🌙 Dark Mode</button>
+    <button class="pill toggle" id="unit">°C</button>
+
+    <div class="search">
+      <span class="search-icon">🔍</span>
+      <input id="q" placeholder="Search for your preferred city..." autocomplete="off">
+      <div class="suggestions" id="sug"></div>
+    </div>
+
+    <button class="pill loc" id="loc">📍 Current Location</button>
+  </div>
+
+  <p id="msg"></p>
+
+  <div class="grid">
+
+    <div class="card c-time">
+      <h1 class="city" id="city">–</h1>
+      <div class="clock" id="clock">--:--</div>
+      <div class="date" id="date"></div>
+    </div>
+
+    <div class="card c-details">
+      <div class="details">
+        <div>
+          <div class="big-temp" id="temp">--°</div>
+          <div class="feels">Feels like: <b id="feel">--°</b></div>
+          <div class="sun"><span class="sun-icon">🌅</span><div>Sunrise<small id="rise">--</small></div></div>
+          <div class="sun"><span class="sun-icon">🌇</span><div>Sunset<small id="set">--</small></div></div>
+        </div>
+
+        <div class="middle">
+          <div class="weather-icon" id="icon">⛅</div>
+          <div class="weather-text" id="wt">–</div>
+        </div>
+
+        <div class="extra">
+          <div><div class="extra-icon">💧</div><b id="hum">--</b><small>Humidity</small></div>
+          <div><div class="extra-icon">💨</div><b id="wind">--</b><small>Wind Speed</small></div>
+          <div><div class="extra-icon">🧭</div><b id="pres">--</b><small>Pressure</small></div>
+          <div><div class="extra-icon">☀️</div><b id="uv">--</b><small>UV</small></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card c-days">
+      <h2>5 Days Forecast</h2>
+      <div id="days"></div>
+    </div>
+
+    <div class="card c-hours">
+      <h2>Hourly Forecast</h2>
+      <div class="hours" id="hours"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
