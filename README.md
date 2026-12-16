@@ -48,3 +48,7 @@ Open‑Meteo бесплатен для некоммерческого испол
 
 * Иконки погоды представлены в виде эмодзи.
 * Дизайн основан на макете панели погоды в Figma.
+
+## Ссылки
+
+[Презентация](https://docs.google.com/presentation/d/1EXS8W80X64dMWU85czkrLYcEBPuMwksvlJ7esQQ7J0I/edit?usp=drive_link)
