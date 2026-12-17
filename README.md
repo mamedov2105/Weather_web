@@ -51,4 +51,4 @@ Open‑Meteo бесплатен для некоммерческого испол
 
 ## Ссылки
 
-[Презентация](https://docs.google.com/presentation/d/1EXS8W80X64dMWU85czkrLYcEBPuMwksvlJ7esQQ7J0I/edit?usp=drive_link)
+[Презентация](https://docs.google.com/presentation/d/1eyUxmvHFAKIBKdN4hXqIOmzb7t_mG66JfgzTLBX-uhw/edit?usp=drive_link)
